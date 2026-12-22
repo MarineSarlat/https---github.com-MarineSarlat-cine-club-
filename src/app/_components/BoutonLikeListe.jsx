@@ -13,6 +13,8 @@ const BoutonLikeListe = ({ ownerId }) => {
     
   };
 
+  //Bouton like
+
   return (
     <form action={liker}>
       <input type="hidden" name="ownerId" value={ownerId} />
